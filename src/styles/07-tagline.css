@@ -1,0 +1,7 @@
+#consult .byline {
+  text-transform: none;
+  font:
+    italic 1.25rem/1.4 Georgia,
+    serif;
+  letter-spacing: 0.025em;
+}

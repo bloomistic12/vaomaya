@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VAOMAYA | The Essence of Divine Living.</title>
+    <link rel="stylesheet" href="styles/00-base.css" />
+
+    <link rel="stylesheet" href="styles/01-chat.css" />
+
+    <link rel="stylesheet" href="styles/02-palette.css" />
+    <link rel="icon" href="assets/emblem.png" />
+    <link rel="stylesheet" href="styles/03-language.css" />
+    <meta
+      name="description"
+      content="Explore spiritual guidance with Nealum Singh, personal rituals, signature perfumes and spiritual gifts. Connect online with Nealum Singh."
+    />
+    <link rel="stylesheet" href="styles/04-identity.css" />
+
+    <script src="app/catalog.js"></script>
+
+    <script src="app/config.js"></script>
+
+    <script src="app/core.js"></script>
+
+    <link rel="stylesheet" href="styles/07-tagline.css" />
+
+    <link rel="stylesheet" href="styles/08-brand.css" />
+
+    <link rel="stylesheet" href="styles/09-sections.css" />
+
+    <link rel="stylesheet" href="styles/10-guide.css" />
+
+    <link rel="stylesheet" href="styles/11-float.css" />
+
+    <link rel="stylesheet" href="styles/12-tour.css" />
+
+    <link rel="stylesheet" href="styles/13-headings.css" />
+
+    <link rel="stylesheet" href="styles/14-intentions.css" />
+
+    <link rel="stylesheet" href="styles/15-garden.css" />
+
+    <link rel="stylesheet" href="styles/16-motion.css" />
+
+    <link rel="stylesheet" href="styles/17-artwork.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#welcome" onclick="homeReading()"
+        ><span class="emblem"></span>VAOMAYA</a
+      >
+      <nav>
+        <a href="#meaning">VAOMAYA</a><a href="#welcome" onclick="homeReading()">Guidance</a
+        ><a href="#paths">Higher Self</a><a href="#collection">Spiritual Gifts</a
+        ><a href="#guide">Nealum</a><a href="#circle">Journey</a>
+      </nav>
+      <div class="flex">
+        <button id="locale" onclick="languages()" aria-label="Language">◎ EN</button
+        ><button class="dark" onclick="studio(pathIndex)">Find My Ritual</button
+        ><button
+          id="menu"
+          aria-label="Menu"
+          onclick="document.querySelector('nav').classList.toggle('open')"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="welcome">
+        <div id="consult">
+          <div class="byline">The Essence of Divine Living.</div>
+          <h1>What truth is your heart quietly searching for?</h1>
+          <div id="thoughts"></div>
+        </div>
+        <div class="painting">
+          <div class="arch">
+            <svg
+              viewBox="0 0 500 530"
+              role="img"
+              aria-label="Meditation on a lotus beneath a golden mandala"
+            >
+              <defs>
+                <path
+                  id="window"
+                  d="M250 12 C212 49 137 30 109 100 C58 104 43 143 48 181 Q13 196 13 244 V457 Q13 516 72 516 H428 Q487 516 487 457 V244 Q487 196 452 181 C457 143 442 104 391 100 C363 30 288 49 250 12Z"
+                />
+                <clipPath id="view"><use href="#window" /></clipPath>
+              </defs>
+              <use
+                href="#window"
+                transform="translate(-5 -5.3) scale(1.02)"
+                fill="none"
+                stroke="#b08742"
+              />
+              <image
+                href="assets/meditation.webp"
+                width="500"
+                height="530"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#view)"
+              />
+              <g aria-hidden="true" clip-path="url(#view)">
+                <g transform="translate(-15 0) scale(.42264753) translate(375 175)">
+                  <path
+                    d="M201 423H54V309H50V334H15V157H51V176H54V58H171V57H146V26H358V57H334V58H443V176H446V157H481V334H449V309H443V423H290"
+                    fill="none"
+                    stroke="#ffe794"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="249"
+                    cy="247"
+                    r="10"
+                    fill="#a61d28"
+                    stroke="#ffe494"
+                    stroke-width="3"
+                  />
+                </g>
+              </g>
+              <use href="#window" stroke="#ad854c" fill="none" />
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section id="meaning">
+        <div class="label">What is VAOMAYA?</div>
+        <h2>Spiritual guidance for everyday life</h2>
+        <p>
+          Some thoughts keep coming back. Let’s sit with one of them and find a small ritual for
+          everyday life.
+        </p>
+        <div class="pictures">
+          <article>
+            <img src="assets/lotus.webp" alt="" />
+            <h3>Counsel Kept in Confidence</h3>
+            <p>
+              Nealum listens with her heart, weaving the wisdom of tarot, astrology, numerology and
+              more into personalized guidance for your soul’s deeper questions.
+            </p>
+            <button class="under" onclick="previewSession()">See a sample session</button>
+          </article>
+          <article>
+            <img src="assets/gifts/perfume.webp" alt="" />
+            <h3>A signature scent</h3>
+            <p>
+              A memory, a flower, a feeling of calm. Each can be the starting point for a personal
+              perfume or mystical attar.
+            </p>
+            <button class="under" onclick="product(0)">Explore perfumes and attars</button>
+          </article>
+        </div>
+      </section>
+      <section id="heartPath">
+        <img src="assets/lakeside.webp" alt="" loading="lazy" />
+        <div>
+          <div class="label">What the soul seeks</div>
+          <h2>Behind every single struggle lies a longing for something deeper.</h2>
+          <p>
+            Sometimes the heart already knows what it needs. It simply needs a little guidance to
+            find its way.
+          </p>
+          <button
+            class="dark"
+            aria-expanded="false"
+            aria-controls="heartPick"
+            onclick="const box=document.getElementById('heartPick');box.hidden=!box.hidden;this.setAttribute('aria-expanded',!box.hidden);if(!box.hidden)box.scrollIntoView({block:'nearest'})"
+          >
+            Explore My Path
+          </button>
+          <div id="heartPick" hidden>
+            <button onclick="openPath(0);document.getElementById('welcome').scrollIntoView()">
+              Health and Inner Well-being</button
+            ><button onclick="openPath(1);document.getElementById('welcome').scrollIntoView()">
+              Love and Relationships</button
+            ><button onclick="openPath(2);document.getElementById('welcome').scrollIntoView()">
+              Wealth and Abundance</button
+            ><button onclick="openPath(3);document.getElementById('welcome').scrollIntoView()">
+              Career and Life Purpose
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="paths">
+        <div class="label">The six senses</div>
+        <h2>A quiet moment with the higher self</h2>
+        <p>Begin with what feels most present today. Then choose a sense.</p>
+        <div id="choices" role="group" aria-label="Choose a life path"></div>
+        <div class="garden">
+          <div><div id="mandala" role="group" aria-label="Choose a sense"></div></div>
+          <div class="reading">
+            <div aria-live="polite">
+              <div class="label" id="senseTitle"></div>
+              <h3 id="question"></h3>
+              <p id="practice"></p>
+              <div id="ways" hidden></div>
+              <p id="action"></p>
+            </div>
+            <div class="flex">
+              <button class="dark" onclick="studio(pathIndex)">Create ritual</button
+              ><button class="under" onclick="previewSession()">Private guidance</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="collection">
+        <div class="label">Collection preview</div>
+        <h2>Spiritual gifts</h2>
+        <div class="grid" id="goods"></div>
+        <button class="dark" onclick="bag()" id="bagButton">Build a gift bag</button>
+      </section>
+      <section id="reflection">
+        <div class="label">A quiet check-in</div>
+        <h2>Take the assessment</h2>
+        <p>Take it slowly. These 20 questions lead to a free summary and a week of reflections.</p>
+        <button class="dark" id="startQuiz" onclick="historyPlan?report():assess()">Begin</button>
+        <button class="outline" onclick="paidReport()">Full report · Paid</button>
+      </section>
+      <section id="guide">
+        <figure><img src="assets/emblem.png" alt="VAOMAYA" /></figure>
+        <div>
+          <div class="label">A note from</div>
+          <h2>Nealum Singh</h2>
+          <p>
+            Three decades in media taught me to listen for the story behind the words. My own
+            spiritual journey taught me to hear what the heart leaves unsaid.
+          </p>
+          <p>
+            I’m Nealum Singh. I bring mystic sciences, spiritual healing and holistic remedies into
+            the everyday art of alchemy. Sometimes it begins with a question whispered for the first
+            time. Together, we find a simple practice to carry its wisdom into daily life.
+          </p>
+          <div class="flex">
+            <button class="gold" onclick="online()">Connect online</button
+            ><button class="under" onclick="previewSession()">See a sample session</button>
+          </div>
+          <div id="credentials"></div>
+        </div>
+      </section>
+      <section id="circle">
+        <div class="label">Private guidance</div>
+        <h2>Four weeks together</h2>
+        <div class="weeks">
+          <article>
+            <span class="weekTag"><span>Week</span> 1</span>
+            <h3>Find clarity</h3>
+            <p>We start with a single question and choose one small ritual to try.</p>
+          </article>
+          <article>
+            <span class="weekTag"><span>Week</span> 2</span>
+            <h3>Notice the shift</h3>
+            <p>What felt natural? What was difficult? Even a small change is worth noticing.</p>
+          </article>
+          <article>
+            <span class="weekTag"><span>Week</span> 3</span>
+            <h3>Look deeper</h3>
+            <p>We return to what still feels unsettled and gently adjust the practice.</p>
+          </article>
+          <article>
+            <span class="weekTag"><span>Week</span> 4</span>
+            <h3>Carry it forward</h3>
+            <p>Together, we choose what feels worth keeping as part of daily life.</p>
+          </article>
+        </div>
+        <button class="dark" onclick="requestInfo()">Ask about the journey</button>
+        <button class="outline" onclick="reviewWeek()">Progress check-in</button>
+      </section>
+    </main>
+    <footer>
+      VAOMAYA <a href="#">Back to top</a>
+      <p>
+        Let the heart rest awhile. Some answers come softly, like the first light on still water.
+        Until then, there is peace in simply being here.
+      </p>
+    </footer>
+    <dialog id="box">
+      <button class="close" aria-label="Close" onclick="box.close()">×</button>
+      <div id="panel"></div>
+    </dialog>
+
+    <script src="app/prompts.js"></script>
+
+    <script src="app/rituals.js"></script>
+
+    <script src="app/assessment.js"></script>
+
+    <script src="app/senses.js"></script>
+
+    <script src="content/guidance.js"></script>
+
+    <script src="app/guidance.js"></script>
+    <div id="supportDock" role="group" aria-label="Language and help">
+      <button
+        class="translateShortcut"
+        aria-haspopup="dialog"
+        aria-controls="languagePicker"
+        onclick="languages()"
+      >
+        <svg
+          aria-hidden="true"
+          width="21"
+          height="21"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M2 5h12M8 2v3m4 0Q10 14 3 17M5 9q2 4 6 6m1 7 5-12 5 12m-8-4h6" /></svg
+        ><span>Translate</span></button
+      ><button
+        id="ask"
+        aria-label="Help"
+        aria-haspopup="dialog"
+        aria-controls="chat"
+        aria-expanded="false"
+      >
+        <span class="mark"></span>Help
+      </button>
+    </div>
+    <dialog id="chat" aria-labelledby="chatname">
+      <div class="chatframe">
+        <div class="chathead">
+          <span class="mark"></span>
+          <div><strong id="chatname">Help</strong></div>
+          <button id="directions" aria-label="Menu">☰</button><button id="clearChat">Clear</button
+          ><button id="dismiss" aria-label="Close chat">×</button>
+        </div>
+        <div class="helpTools">
+          <button onclick="languages()" aria-haspopup="dialog" aria-controls="languagePicker">
+            Translate</button
+          ><small id="mode">Guided replies</small>
+        </div>
+        <div id="thread" role="log" aria-label="Conversation" aria-live="polite"></div>
+        <div class="composer">
+          <form id="askForm">
+            <input
+              id="questionText"
+              aria-label="Your message"
+              placeholder="Ask a question"
+              autocomplete="off"
+              maxlength="600"
+              required
+            /><button>Send</button>
+          </form>
+          <small>Private to this tab · For reflection only</small>
+        </div>
+      </div>
+    </dialog>
+    <script src="app/consultations.js"></script>
+
+    <script src="app/dictionary.js"></script>
+
+    <script src="content/artwork.js"></script>
+
+    <script src="app/artwork.js"></script>
+
+    <script src="app/help.js"></script>
+
+    <script src="app/languages.js"></script>
+
+    <script src="app/tara.js"></script>
+  </body>
+</html>

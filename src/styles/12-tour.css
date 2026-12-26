@@ -1,0 +1,181 @@
+#flyingTara {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 19;
+  pointer-events: none;
+  aspect-ratio: 1;
+  will-change: transform;
+}
+#flyingTara img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 5px 7px #44213a3d) drop-shadow(0 0 5px #fff7dc);
+}
+body.tourActive {
+  --tara-size: 104px;
+  --roomT: calc(var(--tara-size) + 18px);
+  overflow-anchor: none;
+}
+#fairyBox:before,
+#fairyBox.touring:before {
+  display: none;
+}
+#fairyBox.touring {
+  width: min(460px, calc(100vw - 28px));
+}
+#fairyBox.touring .speech {
+  background: #fffef9;
+  padding: 17px 21px 15px;
+}
+#fairyBox.touring .dismissTara {
+  top: 8px;
+  right: 9px;
+  width: 36px;
+  min-height: 36px;
+  font-size: 23px;
+}
+#fairyBox.touring h2 {
+  margin: 9px 35px 5px 0;
+}
+#fairyBox.touring p {
+  margin: 0 0 13px;
+}
+#fairyBox.touring .trail i {
+  height: 3px;
+}
+#fairyBox .steps {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+body .taraFocus {
+  outline: 2px solid #b08132 !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 0 5px #fffdf5dc !important;
+}
+#thoughts button.taraFocus {
+  margin-left: var(--roomT);
+  width: calc(100% - var(--roomT));
+  padding: 12px 10px;
+  border-radius: 18px;
+  border: 0;
+  background: #fffef8;
+}
+#thoughts:has(.taraFocus) {
+  border-top: none;
+  padding: 10px 0;
+}
+#thoughts:has(.taraFocus) button:nth-child(2) {
+  margin-top: 12px;
+}
+#meaning .pictures article button.taraFocus {
+  margin-left: var(--roomT);
+  max-width: calc(100% - var(--roomT));
+  border-radius: 10px;
+  padding: 7px;
+  border: 0;
+}
+#guide button.taraFocus {
+  margin-left: var(--roomT);
+  max-width: calc(100% - var(--roomT));
+}
+#guide .flex:has(.taraFocus) {
+  padding-block: 22px;
+}
+#circle button.taraFocus,
+#startQuiz.taraFocus,
+#bagButton.taraFocus {
+  margin-left: var(--roomT);
+  max-width: calc(100% - var(--roomT));
+}
+#circle button.taraFocus,
+#startQuiz.taraFocus {
+  margin-right: 14px;
+}
+#circle button.taraFocus + button,
+#startQuiz.taraFocus + button {
+  margin-top: 14px;
+}
+#bagButton.taraFocus {
+  margin-top: 48px;
+}
+body[data-tara='paths'] .garden > div:first-child {
+  padding-left: max(0px, calc(var(--roomT) - 5vw - 8px));
+}
+#flyingTara {
+  z-index: 13;
+}
+#flyingTara img {
+  filter: drop-shadow(0 3px 4px #42203932);
+}
+@media (max-width: 1150px) {
+  body.tourActive {
+    --tara-size: 86px;
+  }
+}
+@media (max-width: 760px) {
+  body.tourActive {
+    --tara-size: 70px;
+  }
+  #fairyBox.touring .speech {
+    padding: 14px 16px;
+    max-height: 45dvh;
+  }
+  #fairyBox.touring p {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  #fairyBox.touring .steps button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  #circle button.taraFocus + button,
+  #startQuiz.taraFocus + button {
+    display: block;
+    margin: 20px auto 0;
+  }
+  #thoughts button.taraFocus {
+    gap: 7px;
+    padding: 10px;
+    font-size: 17px;
+  }
+  #thoughts button.taraFocus svg {
+    width: 18px;
+    height: 18px;
+    padding: 6px;
+  }
+  #guide .flex:has(.taraFocus) {
+    justify-content: center;
+    gap: 22px;
+  }
+}
+@media (max-height: 500px) {
+  body.tourActive {
+    --tara-size: 60px;
+  }
+  #fairyBox.touring {
+    width: calc(100vw - 24px);
+    bottom: 6px;
+    right: 12px;
+    translate: none;
+  }
+  #fairyBox.touring .speech {
+    padding: 8px 12px;
+    max-height: 48dvh;
+  }
+  #fairyBox.touring .trail i {
+    display: none;
+  }
+  #fairyBox.touring .trail {
+    float: left;
+    margin: 6px 10px 0 0;
+  }
+  #fairyBox.touring h2 {
+    font-size: 19px;
+    margin: 0 36px 4px 0;
+  }
+  #fairyBox.touring p {
+    font-size: 14px;
+    margin: 0 30px 4px 0;
+  }
+}

@@ -1,0 +1,305 @@
+#welcome {
+  background: linear-gradient(115deg, #fffcf5, #f3f7ed 60%, #dcece1);
+}
+#consult h1 {
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  word-spacing: 0.05em;
+}
+html[lang='en'] #consult h1 em {
+  display: inline-block;
+  margin-top: 0.08em;
+}
+#thoughts button {
+  padding: 16px 0;
+  gap: 16px;
+}
+#thoughts button svg {
+  width: 30px;
+  height: 30px;
+  padding: 11px;
+}
+#thoughts button:nth-child(2) svg {
+  background: #f3eaf8;
+  stroke: #764971;
+}
+#meaning {
+  background: #fffefa;
+  padding: clamp(64px, 7vw, 118px) 6%;
+}
+#meaning > p,
+#paths > p {
+  max-width: 610px;
+  margin: 16px auto 42px;
+  line-height: 1.65;
+}
+#meaning .pictures {
+  max-width: 940px;
+  gap: clamp(40px, 8vw, 120px);
+  margin-top: 54px;
+}
+#meaning .pictures article {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+#meaning .pictures img {
+  width: clamp(150px, 16vw, 218px);
+  padding: 0;
+  outline-offset: 6px;
+  background: #edf4ea;
+}
+#meaning .pictures h3 {
+  margin: 30px 0 8px;
+  font-size: clamp(25px, 2.2vw, 36px);
+  letter-spacing: 0;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+#meaning .pictures p {
+  max-width: 340px;
+  margin: 6px auto 18px;
+}
+#meaning .pictures article button {
+  margin: auto auto 0;
+}
+#paths {
+  background: linear-gradient(160deg, #f1f6ed, #e1eee4);
+  padding-inline: 5%;
+}
+#paths h2,
+.reading h3,
+#meaning h2 {
+  color: #194f42;
+  text-wrap: balance;
+}
+#choices button[aria-pressed='true'],
+#paths .dark,
+#reflection .dark {
+  background: #21594c;
+  color: white;
+  border-color: #21594c;
+}
+.garden > div:first-child {
+  width: 100%;
+  min-width: 0;
+}
+#mandala {
+  width: min(100%, 480px);
+  aspect-ratio: 1;
+  position: relative;
+  margin: auto;
+  container-type: inline-size;
+}
+.branches,
+.core,
+#mandala button {
+  position: absolute;
+}
+.branches {
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  fill: #fff9ea88;
+  stroke: #ad8549;
+  stroke-width: 0.32;
+  pointer-events: none;
+}
+.core {
+  inset: 39%;
+  display: grid;
+  place-items: center;
+  color: #a67a39;
+  z-index: 1;
+  background: #fffdf4;
+  border: 1px solid #bd9d68;
+  border-radius: 50%;
+}
+.core svg {
+  width: 85%;
+  height: auto;
+}
+#mandala button {
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  border: 1px solid #bb995b;
+  border-radius: 50%;
+  background: #fffdf6;
+  color: #255646;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3cqw;
+  align-items: center;
+  justify-content: center;
+  padding: 1cqw;
+  width: 29%;
+  height: 29%;
+  box-shadow: 0 5px 18px #234c3510;
+  font: clamp(13px, 4.7cqw, 22px) / 1.14 Georgia;
+  overflow-wrap: anywhere;
+}
+#mandala button svg {
+  width: 8cqw;
+  height: 8cqw;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+#mandala button[aria-pressed='true'] {
+  background: #1e594b;
+  color: #fff7df;
+  outline: 1px solid #b18e4e;
+  outline-offset: 3px;
+}
+#mandala button:hover {
+  opacity: 1;
+}
+#mandala span {
+  max-width: 100%;
+}
+.reading #action {
+  color: #275847;
+  font: italic 1.2rem/1.55 Georgia;
+  border-inline-start: 2px solid #b89458;
+  padding-inline: 16px;
+}
+#reflection {
+  background: #fffdf6;
+}
+footer {
+  background: #193e36;
+  color: #fff9ec;
+  text-align: center;
+  padding: 46px 20px 100px;
+}
+footer p {
+  font: italic clamp(22px, 2.4vw, 34px) / 1.45 Georgia;
+  color: #fff5d8;
+  max-width: 720px;
+  margin: 22px auto;
+}
+footer a {
+  color: white;
+  margin-inline-start: 20px;
+}
+#languagePicker {
+  padding: 0 22px 26px;
+  max-height: 86dvh;
+}
+#languagePicker .exitBar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  background: white;
+  padding-top: 8px;
+}
+#exitLang {
+  padding: 0;
+  display: grid;
+  place-items: center;
+  font: 30px/1 Arial;
+  width: 44px;
+  height: 44px;
+  color: #194f42;
+  border: 1px solid #b3cdbf;
+  border-radius: 50%;
+  background: #eef6ef;
+}
+#languagePicker > img {
+  width: 80px;
+  margin: 0 auto;
+}
+#languagePicker .filters {
+  top: 52px;
+}
+#languagePicker.expanded > img {
+  display: none;
+}
+#guide figure img {
+  background: white;
+}
+@media (max-width: 760px) {
+  #thoughts button svg {
+    width: 24px;
+    height: 24px;
+    padding: 9px;
+  }
+  #thoughts button {
+    gap: 10px;
+    padding: 13px 0;
+  }
+  #consult h1 {
+    font-size: 11.3vw;
+  }
+  #choices button {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  #mandala {
+    max-width: 385px;
+  }
+  .reading #action {
+    border: none;
+    padding: 0;
+  }
+  .garden {
+    gap: 28px;
+  }
+  #meaning .pictures {
+    gap: 58px;
+  }
+  #paths > p {
+    margin-bottom: 20px;
+  }
+  #guide h2 {
+    line-height: 1.2;
+  }
+}
+@media (max-width: 700px) {
+  #meaning .pictures {
+    grid-template-columns: 1fr;
+  }
+}
+html:not([lang='en']) #mandala button {
+  font-size: clamp(11px, 3.7cqw, 18px);
+}
+html:not([lang='en']) #consult h1 {
+  line-height: 1.35;
+}
+@media (max-width: 1250px) {
+  html:not([lang='en']) nav:not(.open) {
+    display: none;
+  }
+  html:not([lang='en']) #menu {
+    display: block;
+  }
+  html:not([lang='en']) nav.open {
+    display: grid;
+    position: absolute;
+    inset: 100% 0 auto;
+    background: white;
+    padding: 20px;
+  }
+}
+@media (max-width: 600px) {
+  html:not([lang='en']) header .dark {
+    font-size: 11px;
+    max-width: 26vw;
+    padding: 6px;
+    white-space: normal;
+  }
+  html:not([lang='en']) #languagePicker button {
+    overflow-wrap: anywhere;
+  }
+  #consult h1 {
+    word-spacing: normal;
+  }
+  #paths .reading {
+    width: 100%;
+  }
+}

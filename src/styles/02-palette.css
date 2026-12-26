@@ -1,0 +1,341 @@
+:root {
+  --forest: #67418a;
+  --forest-deep: #402656;
+  --ink: #252c50;
+  --gold: #a57838;
+  --paper: #fcf9ff;
+  --gold-light: #ffe4a2;
+  --muted: #555570;
+}
+header {
+  background: #fffbff;
+  padding-inline: 4%;
+  gap: 16px;
+}
+nav {
+  gap: clamp(12px, 1.7vw, 30px);
+  font-size: clamp(14px, 1.08vw, 18px);
+}
+.brand {
+  color: #442653;
+}
+.sun {
+  color: #8d5da1;
+}
+#welcome {
+  color: #222c56;
+  background:
+    radial-gradient(ellipse at 88% 22%, #f9e6f2, transparent 54%),
+    linear-gradient(140deg, #f9f4ff, #ece3f6 62%, #dcebe2);
+}
+#consult em {
+  color: #79508a;
+}
+#consult h1 {
+  font-size: clamp(50px, 6.05vw, 110px);
+}
+.byline,
+#consult .today b,
+.label {
+  color: #744884;
+}
+#thoughts button {
+  font-size: clamp(18px, 1.65vw, 28px);
+  padding-block: 13px;
+  border-color: #bdaac6;
+}
+#thoughts button:hover,
+.back {
+  color: #694086;
+}
+#thoughts span {
+  border-color: #a882b3;
+  color: #724887;
+}
+#thoughts svg {
+  background: #ffedbd;
+}
+#thoughts button:nth-child(2) svg {
+  background: #f8d9ea;
+}
+#thoughts button:nth-child(3) svg {
+  background: #d0e7d5;
+}
+#thoughts button:nth-child(4) svg {
+  background: #d8e6f9;
+}
+#paths {
+  background: #edf5ed;
+}
+#paths h2,
+#guide h2,
+#circle h2 {
+  font-size: clamp(38px, 4.4vw, 76px);
+}
+#flower button {
+  width: 32%;
+  left: 34%;
+  height: 43%;
+  top: 0;
+  transform-origin: 50% 116.28%;
+}
+#flower button svg {
+  stroke: #a68caa;
+}
+#flower button:nth-child(2) svg {
+  fill: #ebe3fa;
+}
+#flower button:nth-child(3) svg {
+  fill: #d5e7fa;
+}
+#flower button:nth-child(4) svg {
+  fill: #f5dbe6;
+}
+#flower button:nth-child(5) svg {
+  fill: #d7eadd;
+}
+#flower button:nth-child(6) svg {
+  fill: #fce9be;
+}
+#flower button[aria-pressed='true'] svg {
+  fill: #704590;
+  stroke: #fff3c8;
+}
+#flower span {
+  font-size: clamp(18px, 1.6vw, 23px);
+}
+#flower span small {
+  font: 13px Arial;
+  letter-spacing: 0;
+  color: inherit;
+}
+#flower .heart {
+  background: #fff9dc;
+}
+#ways {
+  margin: 16px 0;
+}
+#wayButtons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.way {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #a7baac;
+  font-size: 14px;
+}
+.way[aria-pressed='true'] {
+  background: #355e51;
+  color: white;
+}
+#wayText {
+  margin: 16px 0 0;
+}
+#wayLink .under {
+  color: #634184;
+  border-color: #986fa6;
+}
+.reading h3 {
+  font-size: clamp(30px, 3vw, 54px);
+}
+#collection {
+  background: #fff9f3;
+}
+#goods {
+  row-gap: 36px;
+}
+#reflection {
+  background: linear-gradient(110deg, #ebe0f7, #f8e5f0);
+}
+#guide {
+  background: #423154;
+  grid-template-columns: 35% 1fr;
+  gap: 7%;
+  align-items: center;
+  padding: 6% 12%;
+}
+#guide figure {
+  margin: 0;
+  text-align: center;
+}
+#guide svg {
+  display: block;
+  border-radius: 50% 50% 10px 10px;
+  background: linear-gradient(#efe2fa, #ffe7c7);
+  max-width: 300px;
+  margin: auto;
+  width: 100%;
+}
+figcaption {
+  font-size: 14px;
+  margin: 10px;
+}
+#guide .flex {
+  flex-wrap: wrap;
+}
+#guide .gold {
+  margin: 0;
+}
+#circle {
+  background: #f5f8ef;
+}
+.weeks {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  counter-reset: week;
+  margin: 50px auto 12px;
+  text-align: left;
+}
+.weeks article {
+  counter-increment: week;
+  border-top: 1px solid #b7ae99;
+  padding: 20px 0;
+}
+.weeks article:before {
+  content: none;
+  font: 600 13px Arial;
+  letter-spacing: 0.16em;
+  color: #795887;
+}
+.weeks h3 {
+  font-size: 26px;
+  margin: 12px 0;
+}
+#circle button,
+#reflection button {
+  margin: 6px;
+}
+.contact {
+  font-size: 14px;
+  margin: 18px 0;
+  color: #655078;
+}
+#panel textarea[id^='review'] {
+  min-height: 60px;
+}
+#panel label[for^='review'] {
+  border: 0;
+  padding: 0;
+}
+#ask,
+.chathead,
+.composer form button {
+  background: #573576;
+}
+.painting .sound {
+  background: #453051eb;
+}
+@media (max-width: 1150px) {
+  nav {
+    display: none;
+  }
+  nav.open {
+    display: grid;
+    position: absolute;
+    inset: 100% 0 auto;
+    padding: 20px 5%;
+    background: var(--paper);
+  }
+  #menu {
+    display: block;
+    font-size: 24px;
+  }
+  .weeks {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  header {
+    gap: 5px;
+  }
+  .brand {
+    gap: 3px;
+  }
+  header .dark {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  #guide {
+    display: block;
+    padding: 50px 7%;
+  }
+  #guide svg {
+    max-width: 180px;
+  }
+  #guide figure {
+    margin-bottom: 24px;
+  }
+  .weeks {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .weeks p {
+    margin: 0;
+  }
+  #consult h1 {
+    font-size: 12vw;
+  }
+  #flower span {
+    font-size: 16px;
+  }
+  #flower span small {
+    font-size: 11px;
+  }
+  #thoughts button {
+    gap: 9px;
+  }
+  .painting .sound {
+    bottom: 10%;
+  }
+  #wayButtons {
+    justify-content: center;
+  }
+  #circle {
+    padding-bottom: 75px;
+  }
+}
+@media (max-width: 370px) {
+  .brand small {
+    letter-spacing: 0.1em;
+  }
+  .brand {
+    font-size: 17px;
+  }
+  header .flex {
+    gap: 5px;
+  }
+  #flower span small {
+    font-size: 10px;
+  }
+}
+
+header .brand img {
+  width: clamp(172px, 15vw, 223px);
+  height: auto;
+  display: block;
+}
+@media (max-width: 1260px) and (min-width: 1151px) {
+  header {
+    padding-inline: 2%;
+  }
+  nav {
+    gap: 12px;
+  }
+}
+@media (max-width: 600px) {
+  header .brand img {
+    width: min(45vw, 184px);
+  }
+}
+@media (max-width: 345px) {
+  header .brand img {
+    width: 41vw;
+  }
+  header .dark {
+    font-size: 11px;
+    padding: 6px;
+  }
+}

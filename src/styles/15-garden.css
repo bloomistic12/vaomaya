@@ -1,0 +1,103 @@
+#moreModes {
+  border: 1px solid #74518a;
+  color: #59386d;
+  border-radius: 24px;
+  padding: 9px 16px;
+  font-size: 0.87rem;
+  margin: 4px;
+}
+#moreModes::before {
+  content: '+';
+  margin-right: 6px;
+}
+#moreModes[aria-expanded='true']::before {
+  content: '−';
+}
+#moreMethods {
+  padding: 9px 0 0;
+}
+
+#paths {
+  background:
+    radial-gradient(ellipse at 25% 60%, #fffdf0 0%, transparent 52%),
+    linear-gradient(145deg, #eff5eb, #dcefe6);
+}
+#mandala {
+  width: min(100%, 550px);
+  isolation: isolate;
+}
+#mandala .branches {
+  stroke: none;
+  fill: none;
+  overflow: visible;
+}
+#mandala .core {
+  inset: 40%;
+  color: #ffe8a8;
+  background: radial-gradient(#3e7865, #0e433e);
+  border: 3px double #facb72;
+  box-shadow:
+    0 0 0 3px #fff8dc,
+    0 4px 14px #30432b55;
+}
+#mandala button,
+#mandala button[aria-pressed='true'],
+#mandala button:hover {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  color: var(--inkLeaf);
+  width: 27%;
+  height: 26%;
+  gap: 0.85cqw;
+  outline-offset: 1px;
+}
+#mandala button[aria-pressed='true'] {
+  outline: none;
+}
+#mandala button:focus-visible {
+  outline: 3px solid #412756;
+}
+#mandala button svg.leafArt {
+  position: absolute;
+  width: 119%;
+  height: 163%;
+  overflow: visible;
+  transform: rotate(var(--turn));
+  z-index: -1;
+  stroke: none;
+  filter: drop-shadow(0 3px 3px #3d442922);
+  pointer-events: none;
+  transition: scale 0.45s;
+}
+#mandala button[aria-pressed='true'] {
+  color: white;
+}
+#mandala button[aria-pressed='true'] .petalSkin {
+  fill: var(--inkLeaf);
+  stroke: #ac7524;
+  stroke-width: 1.2;
+}
+#mandala button[aria-pressed='true'] .veins {
+  stroke: #ffe39f;
+  opacity: 0.8;
+}
+#mandala button[aria-pressed='true'] .gem {
+  fill: #ffde8d;
+}
+#mandala button svg:not(.leafArt) {
+  width: 7.3cqw;
+  height: 7.3cqw;
+}
+#mandala button span {
+  font-size: clamp(12px, 4.15cqw, 22px);
+  font-weight: 500;
+}
+html:not([lang='en']) #mandala button span {
+  font-size: clamp(10px, 3.24cqw, 17px);
+}
+#guide p:first-of-type {
+  font:
+    italic clamp(21px, 1.8vw, 30px) / 1.45 Georgia,
+    serif;
+}

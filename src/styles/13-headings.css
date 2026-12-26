@@ -1,0 +1,54 @@
+#consult h1,
+html:not([lang='en']) #consult h1 {
+  font-size: clamp(34px, 4.25vw, 75px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  margin: 18px 0 28px;
+}
+#consult h1::first-line {
+  color: #262e54;
+}
+html[lang='en'] #consult h1 {
+  color: #674478;
+  font-style: italic;
+}
+html[lang='en'] #consult h1::first-line {
+  font-style: normal;
+}
+html:not([lang='en']) #consult h1 {
+  line-height: 1.4;
+  letter-spacing: normal;
+  font-size: clamp(29px, 3.6vw, 62px);
+}
+.weekTag {
+  display: block;
+  font: 600 13px/1.5 Arial;
+  color: #735286;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+#languagePicker button[lang] {
+  overflow-wrap: anywhere;
+}
+#languagePicker #limited {
+  color: #5b366c;
+}
+html:not([lang='en']) :is(h2, h3, button, p, label, legend) {
+  overflow-wrap: anywhere;
+}
+html:not([lang='en']) .label {
+  letter-spacing: 0.02em;
+}
+#consult,
+.reading,
+.garden > * {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  #consult h1 {
+    font-size: clamp(30px, 8.8vw, 46px);
+  }
+}

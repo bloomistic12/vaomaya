@@ -1,0 +1,78 @@
+header .brand {
+  color: #66063f;
+  letter-spacing: 0.045em;
+  font:
+    normal clamp(19px, 1.85vw, 29px) Georgia,
+    serif;
+  gap: 7px;
+}
+.emblem {
+  display: block;
+  width: 1.75em;
+  height: 1.75em;
+  background: url(../assets/emblem.png) center / contain no-repeat;
+  mix-blend-mode: normal;
+  border-radius: 0;
+}
+#consult .byline {
+  color: #874e23;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+}
+#guide figure img {
+  width: min(100%, 300px);
+  border-radius: 50% 50% 12px 12px;
+}
+#meaning .pictures img {
+  padding: 0;
+  object-fit: cover;
+}
+#meaning article button {
+  margin: 10px auto;
+  color: #6c174c;
+}
+#languagePicker > img {
+  width: 110px;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+#meaning article p {
+  line-height: 1.6;
+}
+footer {
+  padding-bottom: 95px;
+}
+@media (max-width: 760px) {
+  #meaning article button {
+    grid-column: 2;
+    margin: 0;
+    justify-self: start;
+  }
+  #guide figure img {
+    width: 185px;
+  }
+}
+@media (max-width: 420px) {
+  header .brand {
+    font-size: 16px;
+    gap: 3px;
+  }
+}
+@media (max-width: 700px) {
+  #supportDock .translateShortcut {
+    display: none;
+  }
+  #supportDock #ask {
+    font-size: 0;
+    padding: 4px;
+    gap: 0;
+  }
+  #supportDock {
+    padding: 1px;
+  }
+  .painting .sound {
+    max-width: calc(100% - 104px);
+    white-space: normal;
+    justify-content: center;
+  }
+}

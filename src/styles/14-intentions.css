@@ -1,0 +1,75 @@
+.thoughtCopy small,
+.heartArea {
+  display: block;
+  font: 500 clamp(14px, 1.05vw, 18px) / 1.45 system-ui;
+  color: #38604e;
+  margin-top: 4px;
+  letter-spacing: 0;
+}
+#consult h2:has(+ .heartArea) {
+  margin-bottom: 10px;
+}
+#thoughts.intentions button {
+  font-size: clamp(18px, 1.45vw, 24px);
+  line-height: 1.38;
+}
+#heartPath {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6vw;
+  background: #eef2e7;
+  padding: 5vw 7%;
+  text-align: start;
+}
+#heartPath img {
+  width: 100%;
+  height: 100%;
+  min-height: 370px;
+  object-fit: cover;
+  object-position: 36% center;
+  border-radius: 48% 48% 8px 8px/32% 32% 8px 8px;
+}
+#heartPath h2 {
+  font-size: clamp(32px, 3.45vw, 66px);
+  margin: 16px 0;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+#heartPath p {
+  font: normal clamp(18px, 1.5vw, 25px) / 1.55 Georgia;
+  margin: 0 0 26px;
+  color: #385646;
+}
+#heartPick:not([hidden]) {
+  display: grid;
+  margin-top: 16px;
+}
+#heartPick button {
+  padding: 13px 0;
+  text-align: start;
+  border-bottom: 1px solid #adbaac;
+  font: 20px/1.35 Georgia;
+}
+#heartPick button:hover {
+  color: #694086;
+}
+@media (max-width: 760px) {
+  #heartPath {
+    grid-template-columns: 1fr;
+    padding: 36px 6%;
+  }
+  #heartPath img {
+    min-height: 0;
+    height: auto;
+  }
+  #thoughts.intentions button {
+    font-size: 17px;
+  }
+  #thoughts button {
+    gap: 10px;
+  }
+  .thoughtCopy small {
+    font-size: 13px;
+  }
+}

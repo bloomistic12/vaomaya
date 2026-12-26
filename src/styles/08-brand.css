@@ -1,0 +1,13 @@
+header,
+#languagePicker {
+  background: #fff;
+}
+#guide figure img,
+.mark img {
+  background: #fff;
+  object-fit: contain;
+  border-radius: 50%;
+}
+#languagePicker > img {
+  mix-blend-mode: normal;
+}

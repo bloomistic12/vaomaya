@@ -1,0 +1,555 @@
+#meaning,
+#circle,
+#guide,
+#collection,
+#paths {
+  padding-block: clamp(42px, 4vw, 72px);
+}
+#welcome {
+  gap: clamp(28px, 5vw, 86px);
+}
+.painting {
+  max-width: 575px;
+}
+#meaning .pictures {
+  margin-top: 26px;
+  gap: clamp(30px, 5vw, 80px);
+  position: relative;
+}
+#meaning > p,
+#paths > p {
+  margin-bottom: 26px;
+}
+#meaning .pictures h3 {
+  margin-top: 9px;
+}
+#meaning .pictures p {
+  margin-bottom: 11px;
+}
+#meaning .pictures article .under {
+  margin: 0 auto;
+}
+#meaning .pictures:before {
+  content: '✧';
+  position: absolute;
+  left: 50%;
+  top: 10%;
+  height: 76%;
+  width: 22px;
+  transform: translateX(-50%);
+  background: linear-gradient(#c9ac75, transparent 48%, transparent 52%, #c9ac75) center/1px 100%
+    no-repeat;
+  display: grid;
+  place-items: center;
+  color: #a78039;
+  font-size: 24px;
+}
+#meaning > p.artInvite,
+.discovery {
+  font: italic 18px/1.5 Georgia;
+  color: #705332;
+}
+#meaning > p.artInvite {
+  margin: -9px auto 0;
+}
+#reflection {
+  padding-block: 34px;
+  background: linear-gradient(115deg, #fffcf2, #eff5e9);
+}
+#reflection .label {
+  margin: 5px auto 9px;
+}
+#reflection .discovery {
+  margin-bottom: 5px;
+}
+#reflection p:last-of-type {
+  margin-bottom: 12px;
+}
+.compass {
+  color: #af7c2f;
+  line-height: 0;
+}
+#circle {
+  margin-top: 0;
+}
+.weeks {
+  margin-top: 23px;
+  gap: 0;
+}
+.weeks article {
+  padding: 0 16px 14px;
+  position: relative;
+  border: 0;
+}
+.weeks article:before {
+  content: '';
+  position: absolute;
+  top: 28px;
+  inset-inline: 0;
+  height: 1px;
+  background: #c1a468;
+}
+.weeks article:first-child:before {
+  inset-inline-start: 38px;
+}
+.weeks article:last-child:before {
+  inset-inline-end: calc(100% - 43px);
+}
+.season {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  background: #f5f8ef;
+  stroke: #916423;
+  stroke-width: 1.55;
+  fill: #f7deb0;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  border: 1px solid #c8ac71;
+  border-radius: 50%;
+  padding: 4px;
+  margin-bottom: 12px;
+}
+.weeks h3,
+.weekTag {
+  margin: 0 0 7px;
+}
+.weeks p {
+  margin: 0;
+}
+#goods {
+  margin: 30px auto 24px;
+  row-gap: 26px;
+  max-width: 1210px;
+}
+#goods img {
+  aspect-ratio: 1/1.04;
+}
+#goods h3 {
+  margin: 12px 0 0;
+}
+#heartPath {
+  padding-block: clamp(28px, 3vw, 54px);
+  gap: 4vw;
+}
+#heartPath .artTap {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#heartPath img {
+  min-height: 0;
+  height: 0;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+#heartPath .artTap {
+  min-height: 360px;
+}
+#choices {
+  margin-top: 20px;
+}
+.garden {
+  margin-top: 18px;
+  gap: clamp(24px, 4.5vw, 76px);
+}
+.reading {
+  background: #fffdf4ed;
+  border: 1px solid #c9ad706b;
+  border-radius: 22px;
+  padding: clamp(20px, 2vw, 34px);
+  box-shadow: 0 7px 30px #31553d09;
+}
+#mandala button[aria-pressed='true'] .leafArt {
+  filter: drop-shadow(0 0 7px #c39c56aa);
+}
+#guide {
+  gap: 5%;
+  padding-inline: clamp(30px, 9vw, 166px);
+  grid-template-columns: minmax(200px, 390px) minmax(0, 560px);
+  justify-content: center;
+}
+.signature {
+  font: italic 30px Georgia;
+  color: #ffe1a2;
+  margin: 10px 0 18px;
+}
+footer {
+  padding-top: 32px;
+  padding-bottom: 76px;
+}
+footer p {
+  margin: 14px auto 0;
+}
+.lastSeal {
+  display: block;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+}
+.artOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.artTap,
+#meaning .pictures article button.artTap {
+  display: block;
+  position: relative;
+  background: none;
+  color: #705224;
+  border: 0;
+  padding: 0;
+  margin: 0 auto;
+  width: 100%;
+  font: italic 16px/1.4 Georgia;
+  text-align: center;
+  white-space: normal;
+}
+.artTap:is(:hover, :focus-visible) {
+  opacity: 1;
+}
+.artTap:focus-visible {
+  outline: 2px solid #be934d;
+  outline-offset: 4px;
+}
+.artCaption {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 37px;
+  margin-top: 6px;
+}
+.artCaption .seal {
+  width: 22px;
+  height: 20px;
+  fill: none;
+  stroke: #ab7d31;
+  stroke-width: 1.6;
+  flex: none;
+}
+.art5 .artCaption {
+  color: #ffdfac;
+}
+.art5 img {
+  display: block;
+  margin: auto;
+}
+#box:has(.artBody) {
+  width: min(940px, calc(100% - 26px));
+  border-radius: 24px;
+  background: #fffdf6;
+}
+#box:has(.artBody) #panel {
+  padding: 34px clamp(20px, 4vw, 48px);
+}
+#box:has(.artBody) h2 {
+  font-size: clamp(31px, 3.6vw, 48px);
+  line-height: 1.16;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+#box:has(.artBody) .label {
+  text-transform: none;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  margin: 0 35px 12px 0;
+}
+#box .close {
+  border-radius: 50%;
+  background: white;
+  color: #294e41;
+}
+.artBody {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: clamp(20px, 3vw, 42px);
+  align-items: center;
+  clear: both;
+}
+.artImage > * {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 55vh;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.storyProse {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.storyProse p {
+  margin: 0;
+  line-height: 1.6;
+}
+.storyProse blockquote {
+  margin: 18px 0;
+  border-left: 2px solid #bc964b;
+  padding: 0 0 0 16px;
+  color: #235044;
+}
+.storyProse blockquote p {
+  font: italic 22px/1.38 Georgia;
+  margin-top: 4px;
+}
+.storyProse .flex {
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.storyProse button {
+  white-space: normal;
+}
+@media (max-width: 1150px) {
+  .weeks article:before {
+    display: none;
+  }
+  .weeks {
+    gap: 14px;
+  }
+  .weeks article {
+    padding: 0 0 12px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  #welcome {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 3vw;
+    padding-inline: 4%;
+  }
+  #thoughts button {
+    gap: 9px;
+    padding: 12px 0;
+  }
+  #thoughts button svg {
+    width: 22px;
+    height: 22px;
+    padding: 8px;
+  }
+  #guide {
+    padding-inline: 5%;
+    grid-template-columns: 32% 1fr;
+  }
+  .garden {
+    gap: 20px;
+  }
+  .reading .flex {
+    gap: 12px;
+  }
+}
+@media (max-width: 760px) {
+  #welcome {
+    gap: 14px;
+    padding-block: 26px;
+  }
+  #guide {
+    padding-inline: 7%;
+  }
+  #heartPath img {
+    height: auto;
+    flex: none;
+    width: 100%;
+  }
+  #heartPath .artTap {
+    min-height: 0;
+    height: auto;
+  }
+  #heartPath {
+    gap: 14px;
+  }
+  .garden {
+    gap: 12px;
+  }
+  .reading {
+    width: 100%;
+    min-height: 0;
+  }
+  #guide figure {
+    margin: 0 auto 10px;
+  }
+  .weeks {
+    gap: 0;
+  }
+  .weeks article {
+    padding: 0 0 26px;
+    padding-inline-start: 66px;
+  }
+  .season {
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    inset-inline-start: 0;
+  }
+  .weeks article:not(:last-child):before {
+    display: block;
+    inset-inline-start: 24px;
+    top: 20px;
+    height: 100%;
+    width: 1px;
+  }
+  #circle h2 {
+    margin-bottom: 22px;
+  }
+  #goods {
+    row-gap: 22px;
+  }
+  .artBody {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .artImage > * {
+    max-height: 36svh;
+    width: auto;
+    max-width: 100%;
+    margin: auto;
+  }
+  .artImage svg {
+    width: 100%;
+  }
+  #box:has(.artBody) #panel {
+    padding: 26px 18px;
+  }
+  .storyProse blockquote p {
+    font-size: 20px;
+  }
+}
+@media (max-width: 700px) {
+  #meaning .pictures:before {
+    display: none;
+  }
+  #meaning .pictures {
+    gap: 28px;
+  }
+  #meaning .pictures h3 {
+    margin-top: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .artTap :is(img, .arch),
+  #goods img {
+    transition: none;
+  }
+}
+.artImage {
+  position: relative;
+  width: 100%;
+  background: none;
+  padding: 0;
+  border: 0;
+  cursor: zoom-in;
+}
+.artImage:hover {
+  opacity: 1;
+}
+.artImage .zoomIcon {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  background: #fffdf7;
+  box-shadow: 0 2px 9px #15121225;
+  padding: 8px;
+  stroke: #21594c;
+  fill: none;
+  stroke-width: 1.7;
+}
+#largeView {
+  width: min(96vw, 1250px);
+  max-width: 96vw;
+  background: #fffdf7;
+  border-radius: 18px;
+}
+#largeView > div {
+  padding: 14px;
+  display: grid;
+  place-items: center;
+}
+#largeView img,
+#largeView svg {
+  display: block;
+  max-height: 86svh;
+  width: 100%;
+  object-fit: contain;
+}
+#largeView .close {
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  float: none;
+}
+#guide .art5 img {
+  max-width: 100%;
+}
+#guide .art5 .artCaption {
+  display: flex;
+}
+#guide .signature {
+  font-family: 'Segoe Script', 'Apple Chancery', 'Lucida Handwriting', Georgia, serif;
+}
+@media (max-width: 700px) {
+  #meaning .pictures article .artTap img {
+    width: 145px;
+    height: 145px;
+  }
+  #meaning .pictures article .artTap .artCaption {
+    display: flex;
+  }
+}
+#meaning .pictures article .artTap .artCaption {
+  display: flex;
+}
+#meaning .pictures article button.under.taraFocus {
+  margin-inline-start: var(--roomT);
+}
+#mandala .core:focus-visible {
+  outline: 3px solid #704476;
+  outline-offset: 4px;
+}
+#heartPath .artTap {
+  min-width: 0;
+}
+#meaning .artCaption,
+#guide .artCaption {
+  padding: 0 4px;
+}
+#guide .artCaption {
+  line-height: 1.5;
+}
+#box .artBody .artImage {
+  padding: 0;
+  border-radius: 15px;
+}
+#largeView > div {
+  clear: both;
+}
+#largeView > div > svg {
+  max-width: 84vh;
+}
+#largeView > div > img {
+  max-width: min(100%, 1100px);
+}
+#largeView > div > * {
+  justify-self: center;
+}
+@media (max-width: 760px) {
+  .artTap.art5 {
+    max-width: 230px;
+  }
+  #guide .artTap img {
+    width: 164px;
+  }
+  #meaning .pictures article .artTap {
+    padding: 0;
+  }
+  #heartPath img {
+    max-height: 320px;
+  }
+}
