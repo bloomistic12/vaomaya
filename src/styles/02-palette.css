@@ -160,7 +160,7 @@ nav {
   margin: 0;
   text-align: center;
 }
-#guide svg {
+#guide figure > svg {
   display: block;
   border-radius: 50% 50% 10px 10px;
   background: linear-gradient(#efe2fa, #ffe7c7);
@@ -262,7 +262,7 @@ figcaption {
     display: block;
     padding: 50px 7%;
   }
-  #guide svg {
+  #guide figure > svg {
     max-width: 180px;
   }
   #guide figure {
