@@ -321,7 +321,7 @@ Hello Nealum, please share pricing and availability for|नमस्ते न�
   );
   const counselCopy = [
     'Counsel Kept in Confidence',
-    'Nealum listens with her heart, weaving the wisdom of tarot, astrology, numerology and more into personalized guidance for your soul’s deeper questions.',
+    'Nealum listens with her heart, weaving the wisdom of tarot, astrology, numerology and more into personalised guidance for your soul’s deeper questions.',
   ];
   addRows(
     counselCopy,
@@ -537,9 +537,10 @@ Hello Nealum, please share pricing and availability for|नमस्ते न�
     return t;
   }
   function translate(t, put) {
-    const k = t.trim();
+    const rawKey = t.trim();
+    const k = rawKey.replace(/\s+/g, ' ');
     if (!k || !/[a-z]/i.test(k) || k === 'VAOMAYA') return put(t);
-    const set = (v) => put(t.replace(k, () => v));
+    const set = (v) => put(t.replace(rawKey, () => v));
     if (!vaLang || vaLang === 'en') return set(k);
     const v = local(k);
     if (
